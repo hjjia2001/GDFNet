@@ -1,6 +1,6 @@
 # GDFNet
 
-Official project page for **GDFNet: Low-light image enhancement via Gaussian-guided intensity routing and independent detail compensation**.
+**GDFNet: Low-light image enhancement via Gaussian-guided intensity routing and independent detail compensation**.
 
 (The code will be released upon acceptance of the article.)
 
