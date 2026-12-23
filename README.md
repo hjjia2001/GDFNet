@@ -13,7 +13,7 @@ To install the core dependencies, run the following commands from the repository
 ```bash
 conda create -n gdfnet python=3.9 -y
 conda activate gdfnet
-python -m pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ## Experimental results
